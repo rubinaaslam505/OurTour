@@ -1,0 +1,22 @@
+[
+  {
+    "id": "rec1",
+    "name": "Best of Paris in 7 Days Tour",
+    "info": "This is an amazing tour of Paris for 7 days...",
+    "image": "/images/paris.jpg",
+    "price": "1995"
+  },
+  {
+    "id": "rec2",
+    "name": "Explore London in 5 Days",
+    "info": "Experience the city that never sleeps...",
+    "image":"/images/London.jpg",
+    "price": "1299"
+  },
+  { "id": "rec3",
+    "name": "Explore UAE in 5 Days",
+    "info": "Experience the city that never sleeps...",
+    "image": "/images/UAE.jpg",
+    "price": "1299"
+  }
+]
